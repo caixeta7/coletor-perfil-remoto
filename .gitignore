@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+dist/
+build/
+*.spec
+*.exe
+*.ico
+
+# OS
+Thumbs.db
+.DS_Store
